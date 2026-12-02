@@ -6,6 +6,11 @@
             "formats": ""
         },
         {
+            "set_code": "EVN",
+            "set_name": "EVENTS ",
+            "formats": ""
+        },
+        {
             "set_code": "NUT",
             "set_name": "Warp Zone: Nuclear Throne",
             "formats": ""

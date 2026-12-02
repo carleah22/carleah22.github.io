@@ -1,0 +1,1114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<cockatrice_carddatabase version='4'>
+	<sets>
+		<set>
+			<name>EVN</name>
+			<longname>EVENTS </longname>
+			<settype>Custom</settype>
+			<releasedate>2026-12-02</releasedate>
+		</set>
+	</sets>
+	<cards>
+		<card>
+			<name>Electrovisionary</name>
+			<text>Haste
+Noncreature spells you cast cost {1} less to cast.
+{1}, {T}: Draw a card, then discard a card.</text>
+			<set rarity="uncommon" picurl="https://carleah22.github.io/sets/EVN-files/img/0.png" num="46">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>UR</manacost>
+				<cmc>2</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Struck By Thunder</name>
+			<text>Enchant creature
+When this Aura enters, tap enchanted creature.
+Enchanted creature doesn&apos;t untap during its controller&apos;s untap step.
+Mayhem {1}{U} (You may cast this card from your graveyard for {1}{U} if you discarded it this turn. Timing rules still apply.)</text>
+			<set rarity="common" picurl="https://carleah22.github.io/sets/EVN-files/img/1.png" num="20">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment — Aura</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Static Smith</name>
+			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+Whenever you discard a card, this creature gains menace until end of turn.</text>
+			<set rarity="common" picurl="https://carleah22.github.io/sets/EVN-files/img/2.png" num="37">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Goblin Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Boundary Break</name>
+			<text>Whenever you cast a spell, you may exile seven cards from your graveyard. If you do, copy that spell. You may choose new targets for the copies. (A copy of a permanent spell becomes a token.)</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/3.png" num="11">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Call to Adventure</name>
+			<text>Reveal the top five cards of your library. For each card type, you may put a card of that type from among the revealed cards into your hand. Put the rest into your graveyard.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/4.png" num="12">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Reality Break</name>
+			<text>If you would search your library for one or more cards, instead search your library for twice that many cards. 
+If you would create one or more copies of a spell or permanent, instead create twice that many of those copies.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/5.png" num="17">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Living Legend</name>
+			<text>When this creature enters, you may discard a card. If you do, draw a card. 
+{2}{R}: Immortalize this creature. Activate only as a sorcery. (If it isn&apos;t a Hero, exile it and create a token copy of it, except it&apos;s a 3/2 Hero enchantment creature.)</text>
+			<set rarity="common" picurl="https://carleah22.github.io/sets/EVN-files/img/6.png" num="34">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>1R</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Oracle of Dark Horizons</name>
+			<text>Forsaken — At the beginning of your end step, if an enchantment entered or left the battlefield under your control this turn, you draw a card and you lose 1 life.</text>
+			<set rarity="uncommon" picurl="https://carleah22.github.io/sets/EVN-files/img/7.png" num="27">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>The Weight of History</name>
+			<text>When the Weight of History enters and whenever you cast a historic spell, choose one that hasn&apos;t been chosen this turn yet — (Artifacts, legendaries, and Sagas are historic.)
+• Draw a card.
+• Create a 1/1 colorless Thopter artifact creature token with flying. 
+• Put a +1/+1 counter on each of up to two target creatures.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/8.png" num="57">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>1WU</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Eyes of the Sky</name>
+			<text>Flying
+When this creature enters, investigate. (Create a Clue token. It&apos;s an artifact with &quot;{2}, Sacrifice this token: Draw a card.&quot;)</text>
+			<set rarity="uncommon" picurl="https://carleah22.github.io/sets/EVN-files/img/9.png" num="5">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Bird Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Saiba Inflitrator</name>
+			<text>When this creature enters, return up to one target creature to its owner&apos;s hand.
+Technique — {4}{U}: Put a +1/+1 counter on this creature and draw a card. (Whenever you cast a spell, if this technique hasn&apos;t been used yet, you may pay {4}{U} reduced by that spell&apos;s cost to activate it.)</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/10.png" num="18">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Herald of Envy</name>
+			<text>Flying
+When this creature enters, you may search your library for a basic Plains card or a card named Disenchant, reveal it, put it into your hand, then shuffle.
+Artifacts, creatures, and nonbasic lands your opponents control enter tapped.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/11.png" num="7">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon Angel</type>
+				<maintype>Creature</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Marie, Sinister Starlet</name>
+			<text>Menace, haste
+Whenever a player sacrifices another nontoken creature during your turn, put a +1/+1 counter on Marie. Create a token that&apos;s a copy of the sacrificed creature, except it has haste and decayed. (It can&apos;t block. When it attacks, sacrifice it at end of combat.)</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/12.png" num="52">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Bard Actor</type>
+				<maintype>Creature</maintype>
+				<manacost>1RWB</manacost>
+				<cmc>4</cmc>
+				<colors>WBR</colors>
+				<coloridentity>WBR</coloridentity>
+				<pt>3/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Remedial Tutoring</name>
+			<text>Draw a card. If an opponent has more cards in hand than you, repeat this process.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/13.png" num="8">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Mass-Issue Assistants</name>
+			<text>Squad—Sacrifice a non-Construct creature (As an additional cost to cast this spell, you may sacrifice any number of non-Construct creatures. When this creature enters, create that many copies of it.)
+Deathtouch, decayed
+When this creature enters, you draw a card and you lose 1 life.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/14.png" num="26">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Teferi, Splitter of Seconds</name>
+			<text>Flash 
+When Teferi enters, for each other nonland permanent that entered this turn that doesn&apos;t have vanishing, put a time counter on that permanent. It gains vanishing. (At the beginning of its controller&apos;s upkeep, they remove a time counter from it. When the last is removed, they sacrifice it.)</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/15.png" num="55">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1WU</manacost>
+				<cmc>3</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Curious Obsession</name>
+			<text>Whenever a player attacks one of your opponents, choose a attacking creature they control. They create a token that&apos;s a copy of that creature. The token enters tapped and attacking that opponent. They sacrifice it at the beginning of the next end step.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/16.png" num="31">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>RR</manacost>
+				<cmc>2</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Edge of Imagination</name>
+			<text>Exile target instant or sorcery card from your graveyard and copy it. You may cast the copy without paying its mana cost. Then return that card to your hand.
+Shuffle Edge of Imagination into its owner&apos;s library.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/17.png" num="45">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>UURR</manacost>
+				<cmc>4</cmc>
+				<colors>UR</colors>
+				<coloridentity>UR</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Forsaker of Hopes</name>
+			<text>This creature can&apos;t be blocked by Glimmers.
+Survival — At the beginning of your second main phase, if this creature is tapped, you may sacrifice it. If you do, you may put a Demon, Horror, or Nightmare creature card from your hand onto the battlefield.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/18.png" num="21">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Survivor</type>
+				<maintype>Creature</maintype>
+				<manacost>1BB</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Herald of Gluttony</name>
+			<text>Reach
+When this creature enters, you may search your library for a basic Forest card or a card named Overrun, reveal it, put it into your hand, then shuffle.
+Whenever this creature attacks, if it has power greater then its base power, put a number of +1/+1 counters on it equal to the difference.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/19.png" num="42">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon Hydra</type>
+				<maintype>Creature</maintype>
+				<manacost>2GG</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>5/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Thousand Fist Command</name>
+			<text>Choose two —
+• Thousand Fist Command deals 4 damage to any target.
+• Put four +1/+1 counters on target creature.
+• Target player may discard their hand, then draw four cards.
+• Target player creates a 4/4 red Hand creature token with flying.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/20.png" num="56">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1GUR</manacost>
+				<cmc>4</cmc>
+				<colors>URG</colors>
+				<coloridentity>URG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Herald of Greed</name>
+			<text>Flying
+When this creature enters, you may search your library for a basic Swamp card or a card named Rise of the Dark Realms, reveal it, put it into your hand, then shuffle.
+Whenever a nontoken creature dies, you may pay 1 life. If you do, create a tapped Treasure token.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/21.png" num="23">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon Noble</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>4/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Herald of Wrath</name>
+			<text>Flying
+When this creature enters, you may search your library for a basic Mountain card or a card named Shock, reveal it, put it into your hand, then shuffle.
+{R}: This creature gets +1/+0 until end of turn. Activate only if an opponent lost life this turn.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/22.png" num="33">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon Dragon</type>
+				<maintype>Creature</maintype>
+				<manacost>2RR</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>4/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Herald of Pride</name>
+			<text>Flying
+When this creature enters, search your library for a basic Island card or a card named Divination, reveal it, put it into your hand, then shuffle.
+At the beginning of your end step, untap up to X target permanents, where X is the number of cards you&apos;ve drawn this turn.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/23.png" num="13">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon Sphinx</type>
+				<maintype>Creature</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Mainframe Infomancer</name>
+			<text>Vigilance
+{T}: Add {G}{U}. You can&apos;t spend this mana to cast your first spell each turn unless you control a Demon.</text>
+			<set rarity="uncommon" picurl="https://carleah22.github.io/sets/EVN-files/img/24.png" num="51">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Slug Wizard Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>GU</manacost>
+				<cmc>2</cmc>
+				<colors>UG</colors>
+				<coloridentity>UG</coloridentity>
+				<pt>1/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Digital Meditations</name>
+			<text>Exile the top two cards of your library. Until the end of your next turn, you may play one of those cards. If you cast a creature spell this way, that creature enters with an additional +1/+1 counter on it and gains haste until end of turn.
+Install {4}{R} (You may cast this card from your graveyard by paying {4}{R} or if an opponent has lost life this turn. Then exile it.) </text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/25.png" num="32">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Hexlink Uploader</name>
+			<text>Unveil {4}{B} ({4}{B}, Sacrifice a noncreature: Create a 3/2 black Demon token copy of this creature that can&apos;t unveil. Unveil only once and only as a sorcery.)
+When this creature enters, you draw a card and you lose 1 life.</text>
+			<set rarity="common" picurl="https://carleah22.github.io/sets/EVN-files/img/26.png" num="24">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Faith, Sulfuture CEO</name>
+			<text>Forefront (Whenever you attack, if there is total mana value 15 or greater among attacking creatures and cards in your graveyard, you become cutting edge for the rest of the game.)
+Flying 
+As long as you&apos;re cutting edge, other permanents you control have indestructible.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/27.png" num="6">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Angel Advisor</type>
+				<maintype>Creature</maintype>
+				<manacost>4WW</manacost>
+				<cmc>6</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Installation Wizard</name>
+			<text>At the beginning of combat on your turn, this creature becomes a copy of up to one other target creature you control until end of turn, except it&apos;s name is Customer Service Assistant and it can&apos;t be blocked.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/28.png" num="14">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>2U</manacost>
+				<cmc>3</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Future-Ark Tantalus Nine</name>
+			<text>Forefront (Whenever you attack, if there is total mana value 15 or greater among attacking creatures and cards in your graveyard, you become cutting edge for the rest of the game.)
+As long as you&apos;re cutting edge, this Vehicle is an artifact creature.
+{1}{B}, Sacrifice a creature: You draw a card and you lose 1 life.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/29.png" num="22">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact — Vehicle</type>
+				<maintype>Artifact</maintype>
+				<manacost>4B</manacost>
+				<cmc>5</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>6/5</pt>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Kozilek, Enemy of Existence</name>
+			<text>When you cast this spell, create two tokens that are copies of target permanent.
+During your turn, permanents you don&apos;t control lose all abilities. (Including mana abilities.)
+Whenever an opponent casts a spell, you may copy it. You may choose new targets for the copy.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/30.png" num="2">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Eldrazi</type>
+				<maintype>Creature</maintype>
+				<manacost>11</manacost>
+				<cmc>11</cmc>
+				<pt>11/11</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Cosmic Irrelevance</name>
+			<text>Exile all creatures, artifacts, and enchantments with mana value 6 or less. 
+Exile Cosmic Irrelevance.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/31.png" num="1">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Kindred Sorcery — Eldrazi</type>
+				<maintype>Sorcery</maintype>
+				<manacost>8</manacost>
+				<cmc>8</cmc>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Azaz&apos;s Wayfarer</name>
+			<text>Whenever this creature attacks, you may play an additional land this turn.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/32.png" num="40">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>2/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Worldly Meditations</name>
+			<text>Draw a card. You may put a permanent card with mana value 3 or less from your hand or graveyard onto the battlefield.</text>
+			<set rarity="uncommon" picurl="https://carleah22.github.io/sets/EVN-files/img/33.png" num="58">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Sorcery</type>
+				<maintype>Sorcery</maintype>
+				<manacost>1GW</manacost>
+				<cmc>3</cmc>
+				<colors>WG</colors>
+				<coloridentity>WG</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Makodonis the Mighty</name>
+			<text>Whenever you attack with creatures with total power 6 or greater, you may activate one of Makodonis&apos;s loyalty abilities.
+[+1]: Draw two cards, then discard two cards. For each nonland card discarded this way, put a +1/+1 counter on up to one target creature.
+[-2]: Tap target creature. Put a stun counter on it. It loses all abilities for as long as it remains tapped.
+[-6]: Create two tokens that are copies of another target creature you control.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/34.png" num="15">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Makodonis</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Elspeth, Seeker of Dawn</name>
+			<text>As long as your devotion to white is five or greater, Elspeth is a a 5/5 God enchantment creature with flying and indestructible. (Each {W} in the mana costs of permanents you control counts toward your devotion to white.)
+[+1]: Creatures you control get +1/+1 and gain vigilance until end of turn.
+[-2]: Return target nonland permanent card with mana value 3 or less from your graveyard to the battlefield.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/35.png" num="3">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Elspeth</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>3WW</manacost>
+				<cmc>5</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>The Empress Returned</name>
+			<text>When you cast this spell, create Yoshimaru, a legendary 1/1 white Dog creature token with &quot;Whenever another creature you control enters, put a +1/+1 on Yoshimaru.&quot;
+[+1]: Up to one target creature gains first strike, vigilance, and indestructible until end of turn.
+[-X]: Exile up to X other target nonland permanents. Return those cards to the battlefield under their owner&apos;s control at the beginning of the next end step.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/36.png" num="4">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2WW</manacost>
+				<cmc>4</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Azaz, Orphan of Existence</name>
+			<text>Whenever you cast a spell with mana value greater then Azaz&apos;s loyalty, put loyalty counters on Azaz equal to the difference. 
+[+1]: Exile the top two cards of your library. You may put a card exiled with Azaz into your hand.
+[-2]: Exile another target nonland permanent you control. Create a token that&apos;s a copy of it, except except it&apos;s a 4/4 colorless Eldrazi creature.
+[-11]: You may reveal a colorless card you own from outside the game and cast it without paying its mana cost.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/37.png" num="10">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Azaz</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>2CU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<loyalty>3</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Azaz, Artisan of Arizal</name>
+			<text>Whenever you cast a spell that&apos;s white, blue, black, or red, put a loyalty counter on Azaz.
+[+1]: Mill three cards, then you may return a land card from among them to your hand.
+[-2]: Create a 2/2 Elemental creature token that&apos;s all colors.
+[-3]: Return target multicolored card from your graveyard to your hand.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/38.png" num="39">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Azaz</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>1GG</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<loyalty>3</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Haemostry Headhunter</name>
+			<text>Catalog (Whenever a permanent you control leaves the battlefield, note one of its unnoted types. Your catalog is the number of types noted.)
+Menace
+This creature gets +X/+0, where X is your catalog.</text>
+			<set rarity="uncommon" picurl="https://carleah22.github.io/sets/EVN-files/img/39.png" num="49">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Advisor Assassin</type>
+				<maintype>Creature</maintype>
+				<manacost>BR</manacost>
+				<cmc>2</cmc>
+				<colors>BR</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Vatborn Shock Trooper</name>
+			<text>Haste
+When this creature enters, create a Vat token. (It&apos;s an artifact with &quot;{3}: This artifact becomes a copy of target creature you control, except it&apos;s an artifact creature. It can&apos;t block. Sacrifice it at the beginning of the next end step.&quot;)</text>
+			<set rarity="common" picurl="https://carleah22.github.io/sets/EVN-files/img/40.png" num="38">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Mutant Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>3R</manacost>
+				<cmc>4</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Solidaritist Strikekeeper</name>
+			<text>Exemplar — Whenever a creature you control with total power and toughness 6 or greater dies, each opponent loses 2 life.
+{B}: This creature gets +1/+0 until end of turn. Activate only during your turn.</text>
+			<set rarity="common" picurl="https://carleah22.github.io/sets/EVN-files/img/41.png" num="30">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Human Citizen Ninja</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Lavinia, Keeper of Order</name>
+			<text>Vigilance
+Once during each of your turns, you may cast an instant spell or a permanent spell with flash from your graveyard. If an instant spell cast this way would be put into your graveyard, exile it instead. If you cast a permanent spell this way, that permanent enters with a finality counter on it.</text>
+			<set rarity="uncommon" picurl="https://carleah22.github.io/sets/EVN-files/img/42.png" num="50">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Soldier</type>
+				<maintype>Creature</maintype>
+				<manacost>2WU</manacost>
+				<cmc>4</cmc>
+				<colors>WU</colors>
+				<coloridentity>WU</coloridentity>
+				<pt>3/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Omenpath Stabilization</name>
+			<text>Search your library for a land card or a creature card with mana value 1 or less, put that card onto the battlefield, then shuffle. If that card is a land card, it enters tapped.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/43.png" num="43">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Instant</type>
+				<maintype>Instant</maintype>
+				<manacost>2G</manacost>
+				<cmc>3</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>3</tablerow>
+		</card>
+		<card>
+			<name>Loyalist of the Purse</name>
+			<text>Haste
+{T}: Exile target card from a graveyard.
+{T}, Pay 1 life: Create a Treasure token.
+{X}, {T}: Put a creature card with mana value X exiled with this creature onto the battlefield under your control with a finality counter on it. Activate only as a sorcery. You can&apos;t spend mana produced by lands to activate this ability.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/44.png" num="25">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Mercenary</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Seeker of Fire</name>
+			<text>Whenever this creature attacks, you may discard your hand. If you do, draw cards equal to its power. 
+Exhaust — {4}{R}{R}: This creature becomes a Dragon with base power and toughness 6/6 and flying. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/45.png" num="36">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Sorcerer</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>R</coloridentity>
+				<pt>3/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Seeker of Light</name>
+			<text>Whenever an opponent casts their first noncreature spell each turn, draw a card unless that player pays {X}, where X is this creature&apos;s power.
+Exhaust — {3}{W}{W}: This creature becomes a Angel with base power and toughness 4/4, flying, and vigilance. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/46.png" num="9">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Cleric</type>
+				<maintype>Creature</maintype>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
+				<colors>W</colors>
+				<coloridentity>W</coloridentity>
+				<pt>1/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Seeker of Sin</name>
+			<text>Whenever this creature enters or attacks, mill a card. Return that card to your hand unless any opponent pays life equal to this creature&apos;s power.
+Exhaust — {3}{B}{B}: This creature becomes a Demon with base power and toughness 3/3, menace, and lifelink. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/47.png" num="28">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Warlock</type>
+				<maintype>Creature</maintype>
+				<manacost>2B</manacost>
+				<cmc>3</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Seeker of Riddles</name>
+			<text>Whenever this creature deals combat damage to a player, mill that many cards. You may put an instant or sorcery card milled this way into your hand. 
+Exhaust — {3}{U}{U}: This creature becomes a Sphinx with base power and toughness 4/4 and hexproof. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/48.png" num="19">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Wizard</type>
+				<maintype>Creature</maintype>
+				<manacost>U</manacost>
+				<cmc>1</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Seeker of Paths</name>
+			<text>{T}: Add an amount of {G} equal to this creature&apos;s power. 
+Exhaust — {X}{G}{G}: This creature becomes a Hydra with base power and toughness X/X and trample. (Activate each exhaust ability only once.)</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/49.png" num="44">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Human Druid</type>
+				<maintype>Creature</maintype>
+				<manacost>1G</manacost>
+				<cmc>2</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+				<pt>1/2</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Shadow of Perfection</name>
+			<text>Flying, lifelink
+Pinpoint — At the beginning of your upkeep, each player reveals the top card of their library and loses life equal to that card&apos;s mana value. If that player has been dealt 5 or more combat damage by your commander, they put that card into their graveyard. Otherwise, they put it into their hand.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/50.png" num="29">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Creature — Demon</type>
+				<maintype>Creature</maintype>
+				<manacost>2BB</manacost>
+				<cmc>4</cmc>
+				<colors>B</colors>
+				<coloridentity>B</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Princess Leia Organa</name>
+			<text>Whenever Princess Leia Organa attacks, create a 1/1 red Rebel creature token. 
+Alliance — Whenever another creature you control enters, put a +1/+1 counter on up to one target creature you control. Whenever that creature deals combat damage to a player this turn, draw a card.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/51.png" num="54">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Human Noble Rebel</type>
+				<maintype>Creature</maintype>
+				<manacost>1GWU</manacost>
+				<cmc>4</cmc>
+				<colors>WUG</colors>
+				<coloridentity>WUG</coloridentity>
+				<pt>2/4</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Gitaxian Augur // Gitaxian Probe</name>
+			<text>Lifelink
+Whenever you cast a Phyrexian spell, this creature becomes prepared. (While it&apos;s prepared, you may cast a copy of its spell. Doing so unprepares it.)
+
+---
+
+({UP} can be paid with either {U} or 2 life.)
+Look at target player&apos;s hand.
+Draw a card.</text>
+			<set rarity="uncommon" picurl="https://carleah22.github.io/sets/EVN-files/img/52.png" num="48">EVN</set>
+			<prop>
+				<layout>adventure</layout>
+				<side>front</side>
+				<type>Creature — Phyrexian Artificer // Sorcery</type>
+				<maintype>Creature</maintype>
+				<manacost>UB // U/P</manacost>
+				<cmc>2</cmc>
+				<colors>UB</colors>
+				<coloridentity>UB</coloridentity>
+				<pt>2/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Blarnish, Mist Knight</name>
+			<text></text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/53.png" num="41">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Frog Knight</type>
+				<maintype>Creature</maintype>
+				<manacost>3G</manacost>
+				<cmc>4</cmc>
+				<colors>G</colors>
+				<coloridentity>G</coloridentity>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Tireless Tinkerer</name>
+			<text>Draft this card face up.
+As you draft a card, you may remove it from the draft face down. At the end of the draft, add a copy of Tireless Tinkerer to your card pool for each card removed this way.
+{T}: Add {C}.
+{7}, {T}: Draw three cards.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/54.png" num="61">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+				<pt>1/1</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Irradiant Glimmerstone</name>
+			<text>{T}: Untap target Gate. 
+{1}, {T}: Add one mana of any color.</text>
+			<set rarity="common" picurl="https://carleah22.github.io/sets/EVN-files/img/55.png" num="59">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact</type>
+				<maintype>Artifact</maintype>
+				<manacost>2</manacost>
+				<cmc>2</cmc>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Mardizaz, Wasteland Brutalist</name>
+			<text>Menace
+Whenever Mardizaz attacks, you may pay {BR}. If you do, create a tapped Junk token. (It&apos;s an artifact with &quot;{T}, Sacrifice this token: Exile the top card of your library. You may play that card this turn. Activate only as a sorcery.&quot;)
+Whenever you cast a spell from anywhere but your hand, Mardizaz deals 3 damage to each opponent.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/56.png" num="35">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Creature — Goblin Artificer</type>
+				<maintype>Creature</maintype>
+				<manacost>2R</manacost>
+				<cmc>3</cmc>
+				<colors>R</colors>
+				<coloridentity>BR</coloridentity>
+				<pt>3/3</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>Omnifocal Overseer</name>
+			<text>Ward {3}
+When this creature enters, create three Mage-Ring token. (They&apos;re artifacts with &quot;{T}, Sacrifice this artifact: Add {C}.&quot; and &quot;{3}, {T}, Sacrifice this artifact: Cast the top card of the Incursion deck.&quot;)
+Whenever a player casts a spell from the Incursion deck, copy it. You may choose new targets for the copy. (Copies of permanent spells become tokens.)</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/57.png" num="60">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Artifact Creature — Construct</type>
+				<maintype>Creature</maintype>
+				<manacost>7</manacost>
+				<cmc>7</cmc>
+				<pt>5/5</pt>
+			</prop>
+			<tablerow>2</tablerow>
+		</card>
+		<card>
+			<name>From the Ground Up</name>
+			<text>When this enchantment enters, each player sacrifices two nontoken creatures of their choice.
+Whenever you sacrifice a nontoken creature, create X tapped Treasure tokens, where X is that creature&apos;s mana value.</text>
+			<set rarity="rare" picurl="https://carleah22.github.io/sets/EVN-files/img/58.png" num="47">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2BRG</manacost>
+				<cmc>5</cmc>
+				<colors>BRG</colors>
+				<coloridentity>BRG</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Popular Immortality</name>
+			<text>Whenever you amp it up, you may cast a spell from your hand without paying its mana cost. This ability triggers only once each turn. (You amp it up by casting your second spell each turn and/or by attacking with three or more creatures.)</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/59.png" num="16">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Enchantment</type>
+				<maintype>Enchantment</maintype>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
+				<colors>U</colors>
+				<coloridentity>U</coloridentity>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+		<card>
+			<name>Nicol Bolas, Dracotyrant</name>
+			<text>Skip your draw step.
+Pay 1 life: You may activate an additional loyalty ability of Nicol Bolas this turn. 
+[+1]: Add one mana of any color.
+[-1]: Mill three cards. When you do, exile target card from a graveyard. Copy that card. You may cast the copy.
+[-2]: Each opponent loses 3 life unless that player sacrifices a nonland permanent of their choice or discards a card.</text>
+			<set rarity="mythic" picurl="https://carleah22.github.io/sets/EVN-files/img/60.png" num="53">EVN</set>
+			<prop>
+				<layout>normal</layout>
+				<side>front</side>
+				<type>Legendary Planeswalker — Bolas</type>
+				<maintype>Planeswalker</maintype>
+				<manacost>1UBBBR</manacost>
+				<cmc>6</cmc>
+				<colors>UBR</colors>
+				<coloridentity>UBR</coloridentity>
+				<loyalty>4</loyalty>
+			</prop>
+			<tablerow>1</tablerow>
+		</card>
+	</cards>
+</cockatrice_carddatabase>

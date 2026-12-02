@@ -1,0 +1,810 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Electrovisionary",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/0.png"
+			}
+		},
+		{
+			"name": "Struck By Thunder",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/1.png"
+			}
+		},
+		{
+			"name": "Static Smith",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Goblin Artificer",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/2.png"
+			}
+		},
+		{
+			"name": "Boundary Break",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Enchantment",
+			"collector_number": "11",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/3.png"
+			}
+		},
+		{
+			"name": "Call to Adventure",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Sorcery",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/4.png"
+			}
+		},
+		{
+			"name": "Reality Break",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Enchantment",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/5.png"
+			}
+		},
+		{
+			"name": "Living Legend",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Human Soldier",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/6.png"
+			}
+		},
+		{
+			"name": "Oracle of Dark Horizons",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "27",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/7.png"
+			}
+		},
+		{
+			"name": "The Weight of History",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{U}",
+			"type": "Legendary Enchantment",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/8.png"
+			}
+		},
+		{
+			"name": "Eyes of the Sky",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact Creature — Bird Construct",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/9.png"
+			}
+		},
+		{
+			"name": "Saiba Inflitrator",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Human Ninja",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/10.png"
+			}
+		},
+		{
+			"name": "Herald of Envy",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Demon Angel",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/11.png"
+			}
+		},
+		{
+			"name": "Marie, Sinister Starlet",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}{W}{B}",
+			"type": "Legendary Creature — Human Bard Actor",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/12.png"
+			}
+		},
+		{
+			"name": "Remedial Tutoring",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/13.png"
+			}
+		},
+		{
+			"name": "Mass-Issue Assistants",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/14.png"
+			}
+		},
+		{
+			"name": "Teferi, Splitter of Seconds",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{U}",
+			"type": "Legendary Creature — Human Wizard",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/15.png"
+			}
+		},
+		{
+			"name": "Curious Obsession",
+			"rarity": "rare",
+			"mana_cost": "{R}{R}",
+			"type": "Enchantment",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/16.png"
+			}
+		},
+		{
+			"name": "Edge of Imagination",
+			"rarity": "rare",
+			"mana_cost": "{U}{U}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/17.png"
+			}
+		},
+		{
+			"name": "Forsaker of Hopes",
+			"rarity": "mythic",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Creature — Human Survivor",
+			"collector_number": "21",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/18.png"
+			}
+		},
+		{
+			"name": "Herald of Gluttony",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Creature — Demon Hydra",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/19.png"
+			}
+		},
+		{
+			"name": "Thousand Fist Command",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{U}{R}",
+			"type": "Sorcery",
+			"collector_number": "56",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/20.png"
+			}
+		},
+		{
+			"name": "Herald of Greed",
+			"rarity": "mythic",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Creature — Demon Noble",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/21.png"
+			}
+		},
+		{
+			"name": "Herald of Wrath",
+			"rarity": "mythic",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Demon Dragon",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/22.png"
+			}
+		},
+		{
+			"name": "Herald of Pride",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Creature — Demon Sphinx",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/23.png"
+			}
+		},
+		{
+			"name": "Mainframe Infomancer",
+			"rarity": "uncommon",
+			"mana_cost": "{G}{U}",
+			"type": "Artifact Creature — Slug Wizard Artificer",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/24.png"
+			}
+		},
+		{
+			"name": "Digital Meditations",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Sorcery",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/25.png"
+			}
+		},
+		{
+			"name": "Hexlink Uploader",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact Creature — Human Warlock",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/26.png"
+			}
+		},
+		{
+			"name": "Faith, Sulfuture CEO",
+			"rarity": "mythic",
+			"mana_cost": "{4}{W}{W}",
+			"type": "Legendary Creature — Angel Advisor",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/27.png"
+			}
+		},
+		{
+			"name": "Installation Wizard",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Human Wizard Artificer",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/28.png"
+			}
+		},
+		{
+			"name": "Future-Ark Tantalus Nine",
+			"rarity": "mythic",
+			"mana_cost": "{4}{B}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/29.png"
+			}
+		},
+		{
+			"name": "Kozilek, Enemy of Existence",
+			"rarity": "mythic",
+			"mana_cost": "{11}",
+			"type": "Legendary Creature — Eldrazi",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/30.png"
+			}
+		},
+		{
+			"name": "Cosmic Irrelevance",
+			"rarity": "rare",
+			"mana_cost": "{8}",
+			"type": "Kindred Sorcery — Eldrazi",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/31.png"
+			}
+		},
+		{
+			"name": "Azaz's Wayfarer",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/32.png"
+			}
+		},
+		{
+			"name": "Worldly Meditations",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{W}",
+			"type": "Sorcery",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/33.png"
+			}
+		},
+		{
+			"name": "Makodonis the Mighty",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Legendary Planeswalker — Makodonis",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/34.png"
+			}
+		},
+		{
+			"name": "Elspeth, Seeker of Dawn",
+			"rarity": "mythic",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Legendary Planeswalker — Elspeth",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/35.png"
+			}
+		},
+		{
+			"name": "The Empress Returned",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Legendary Planeswalker",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/36.png"
+			}
+		},
+		{
+			"name": "Azaz, Orphan of Existence",
+			"rarity": "mythic",
+			"mana_cost": "{2}{C}{U}",
+			"type": "Legendary Planeswalker — Azaz",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/37.png"
+			}
+		},
+		{
+			"name": "Azaz, Artisan of Arizal",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Legendary Planeswalker — Azaz",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/38.png"
+			}
+		},
+		{
+			"name": "Haemostry Headhunter",
+			"rarity": "uncommon",
+			"mana_cost": "{B}{R}",
+			"type": "Creature — Human Advisor Assassin",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/39.png"
+			}
+		},
+		{
+			"name": "Vatborn Shock Trooper",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Creature — Mutant Soldier",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/40.png"
+			}
+		},
+		{
+			"name": "Solidaritist Strikekeeper",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Artifact Creature — Human Citizen Ninja",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/41.png"
+			}
+		},
+		{
+			"name": "Lavinia, Keeper of Order",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Legendary Creature — Human Soldier",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/42.png"
+			}
+		},
+		{
+			"name": "Omenpath Stabilization",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}",
+			"type": "Instant",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/43.png"
+			}
+		},
+		{
+			"name": "Loyalist of the Purse",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Human Mercenary",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/44.png"
+			}
+		},
+		{
+			"name": "Seeker of Fire",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Human Sorcerer",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/45.png"
+			}
+		},
+		{
+			"name": "Seeker of Light",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Human Cleric",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/46.png"
+			}
+		},
+		{
+			"name": "Seeker of Sin",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Human Warlock",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/47.png"
+			}
+		},
+		{
+			"name": "Seeker of Riddles",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "Creature — Human Wizard",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/48.png"
+			}
+		},
+		{
+			"name": "Seeker of Paths",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Human Druid",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/49.png"
+			}
+		},
+		{
+			"name": "Shadow of Perfection",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Creature — Demon",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/50.png"
+			}
+		},
+		{
+			"name": "Princess Leia Organa",
+			"rarity": "mythic",
+			"mana_cost": "{1}{G}{W}{U}",
+			"type": "Legendary Creature — Human Noble Rebel",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/51.png"
+			}
+		},
+		{
+			"name": "Gitaxian Augur",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{B}",
+			"type": "Creature — Phyrexian Artificer",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/52.png"
+			}
+		},
+		{
+			"name": "Blarnish, Mist Knight",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}",
+			"type": "Legendary Creature — Frog Knight",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/53.png"
+			}
+		},
+		{
+			"name": "Tireless Tinkerer",
+			"rarity": "rare",
+			"mana_cost": "{2}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/54.png"
+			}
+		},
+		{
+			"name": "Irradiant Glimmerstone",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Artifact",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/55.png"
+			}
+		},
+		{
+			"name": "Mardizaz, Wasteland Brutalist",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Goblin Artificer",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/56.png"
+			}
+		},
+		{
+			"name": "Omnifocal Overseer",
+			"rarity": "rare",
+			"mana_cost": "{7}",
+			"type": "Artifact Creature — Construct",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/57.png"
+			}
+		},
+		{
+			"name": "From the Ground Up",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{R}{G}",
+			"type": "Enchantment",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/58.png"
+			}
+		},
+		{
+			"name": "Popular Immortality",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Legendary Enchantment",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/59.png"
+			}
+		},
+		{
+			"name": "Nicol Bolas, Dracotyrant",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{B}{B}{B}{R}",
+			"type": "Legendary Planeswalker — Bolas",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://carleah22.github.io/sets/EVN-files/img/60.png"
+			}
+		}
+	]
+
+[rare(1)]
+	1 Boundary Break
+	1 Call to Adventure
+	1 Reality Break
+	1 The Weight of History
+	2 Saiba Inflitrator
+	1 Herald of Envy
+	1 Marie, Sinister Starlet
+	2 Remedial Tutoring
+	2 Mass-Issue Assistants
+	1 Teferi, Splitter of Seconds
+	2 Curious Obsession
+	2 Edge of Imagination
+	1 Forsaker of Hopes
+	1 Herald of Gluttony
+	2 Thousand Fist Command
+	1 Herald of Greed
+	1 Herald of Wrath
+	1 Herald of Pride
+	2 Digital Meditations
+	1 Faith, Sulfuture CEO
+	2 Installation Wizard
+	1 Future-Ark Tantalus Nine
+	1 Kozilek, Enemy of Existence
+	2 Cosmic Irrelevance
+	2 Azaz's Wayfarer
+	1 Makodonis the Mighty
+	1 Elspeth, Seeker of Dawn
+	1 The Empress Returned
+	1 Azaz, Orphan of Existence
+	1 Azaz, Artisan of Arizal
+	2 Omenpath Stabilization
+	2 Loyalist of the Purse
+	2 Seeker of Fire
+	2 Seeker of Light
+	2 Seeker of Sin
+	2 Seeker of Riddles
+	2 Seeker of Paths
+	2 Shadow of Perfection
+	1 Princess Leia Organa
+	2 Blarnish, Mist Knight
+	2 Tireless Tinkerer
+	2 Mardizaz, Wasteland Brutalist
+	2 Omnifocal Overseer
+	2 From the Ground Up
+	1 Popular Immortality
+	1 Nicol Bolas, Dracotyrant
+[uncommon(3)]
+	4 Electrovisionary
+	4 Oracle of Dark Horizons
+	4 Eyes of the Sky
+	4 Mainframe Infomancer
+	4 Worldly Meditations
+	4 Haemostry Headhunter
+	4 Lavinia, Keeper of Order
+	4 Gitaxian Augur
+[common(6)]
+	8 Struck By Thunder
+	8 Static Smith
+	8 Living Legend
+	8 Hexlink Uploader
+	8 Vatborn Shock Trooper
+	8 Solidaritist Strikekeeper
+	8 Irradiant Glimmerstone
+[common | masterpiece(1)]
+	8 Struck By Thunder
+	8 Static Smith
+	8 Living Legend
+	8 Hexlink Uploader
+	8 Vatborn Shock Trooper
+	8 Solidaritist Strikekeeper
+	8 Irradiant Glimmerstone
+[foil(1)]
+	6 Electrovisionary
+	12 Struck By Thunder
+	12 Static Smith
+	1 Boundary Break
+	1 Call to Adventure
+	1 Reality Break
+	12 Living Legend
+	6 Oracle of Dark Horizons
+	1 The Weight of History
+	6 Eyes of the Sky
+	2 Saiba Inflitrator
+	1 Herald of Envy
+	1 Marie, Sinister Starlet
+	2 Remedial Tutoring
+	2 Mass-Issue Assistants
+	1 Teferi, Splitter of Seconds
+	2 Curious Obsession
+	2 Edge of Imagination
+	1 Forsaker of Hopes
+	1 Herald of Gluttony
+	2 Thousand Fist Command
+	1 Herald of Greed
+	1 Herald of Wrath
+	1 Herald of Pride
+	6 Mainframe Infomancer
+	2 Digital Meditations
+	12 Hexlink Uploader
+	1 Faith, Sulfuture CEO
+	2 Installation Wizard
+	1 Future-Ark Tantalus Nine
+	1 Kozilek, Enemy of Existence
+	2 Cosmic Irrelevance
+	2 Azaz's Wayfarer
+	6 Worldly Meditations
+	1 Makodonis the Mighty
+	1 Elspeth, Seeker of Dawn
+	1 The Empress Returned
+	1 Azaz, Orphan of Existence
+	1 Azaz, Artisan of Arizal
+	6 Haemostry Headhunter
+	12 Vatborn Shock Trooper
+	12 Solidaritist Strikekeeper
+	6 Lavinia, Keeper of Order
+	2 Omenpath Stabilization
+	2 Loyalist of the Purse
+	2 Seeker of Fire
+	2 Seeker of Light
+	2 Seeker of Sin
+	2 Seeker of Riddles
+	2 Seeker of Paths
+	2 Shadow of Perfection
+	1 Princess Leia Organa
+	6 Gitaxian Augur
+	2 Blarnish, Mist Knight
+	2 Tireless Tinkerer
+	12 Irradiant Glimmerstone
+	2 Mardizaz, Wasteland Brutalist
+	2 Omnifocal Overseer
+	2 From the Ground Up
+	1 Popular Immortality
+	1 Nicol Bolas, Dracotyrant
+[wildcard(1)]
+	15 Electrovisionary
+	6 Struck By Thunder
+	6 Static Smith
+	4 Boundary Break
+	4 Call to Adventure
+	4 Reality Break
+	6 Living Legend
+	15 Oracle of Dark Horizons
+	4 The Weight of History
+	15 Eyes of the Sky
+	7 Saiba Inflitrator
+	4 Herald of Envy
+	4 Marie, Sinister Starlet
+	7 Remedial Tutoring
+	7 Mass-Issue Assistants
+	4 Teferi, Splitter of Seconds
+	7 Curious Obsession
+	7 Edge of Imagination
+	4 Forsaker of Hopes
+	4 Herald of Gluttony
+	7 Thousand Fist Command
+	4 Herald of Greed
+	4 Herald of Wrath
+	4 Herald of Pride
+	15 Mainframe Infomancer
+	7 Digital Meditations
+	6 Hexlink Uploader
+	4 Faith, Sulfuture CEO
+	7 Installation Wizard
+	4 Future-Ark Tantalus Nine
+	4 Kozilek, Enemy of Existence
+	7 Cosmic Irrelevance
+	7 Azaz's Wayfarer
+	15 Worldly Meditations
+	4 Makodonis the Mighty
+	4 Elspeth, Seeker of Dawn
+	4 The Empress Returned
+	4 Azaz, Orphan of Existence
+	4 Azaz, Artisan of Arizal
+	15 Haemostry Headhunter
+	6 Vatborn Shock Trooper
+	6 Solidaritist Strikekeeper
+	15 Lavinia, Keeper of Order
+	7 Omenpath Stabilization
+	7 Loyalist of the Purse
+	7 Seeker of Fire
+	7 Seeker of Light
+	7 Seeker of Sin
+	7 Seeker of Riddles
+	7 Seeker of Paths
+	7 Shadow of Perfection
+	4 Princess Leia Organa
+	15 Gitaxian Augur
+	7 Blarnish, Mist Knight
+	7 Tireless Tinkerer
+	6 Irradiant Glimmerstone
+	7 Mardizaz, Wasteland Brutalist
+	7 Omnifocal Overseer
+	7 From the Ground Up
+	4 Popular Immortality
+	4 Nicol Bolas, Dracotyrant
